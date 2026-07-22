@@ -1,4 +1,6 @@
-theme=dark
+<<<<<<< HEAD
+theme=dark-light-blue
+>>>>>>> experiment/light-theme
 language=zh-CN
 page_size=10
 
