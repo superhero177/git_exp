@@ -1,0 +1,17 @@
+# 本地配置与敏感文件
+.env
+*.key
+
+# 日志和临时文件
+*.log
+temp/
+~$*.docx
+
+# 编辑器配置
+.vscode/
+.idea/
+*.swp
+
+# 构建产物
+build/
+dist/
